@@ -1,0 +1,176 @@
+/* -------------------------------
+   Base Page Styling
+--------------------------------*/
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #a7f3d0, #ede9fe); /* teal → lavender gradient */
+  margin: 0;
+  padding: 0;
+  color: #222;
+  min-height: 100vh;
+}
+
+/* Headings */
+h1, h2, h3 {
+  text-align: center;
+  margin: 20px 0;
+  font-weight: 700;
+  color: #312e81; /* deep lavender */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+}
+
+/* Paragraphs */
+p {
+  text-align: center;
+  margin: 10px 0;
+  color: #374151;
+}
+
+/* -------------------------------
+   Navigation Bar (Stylish)
+--------------------------------*/
+.navbar {
+  background: linear-gradient(90deg, #14b8a6, #6366f1); /* teal → violet */
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar a::after {
+  content: "";
+  display: block;
+  height: 3px;
+  width: 0%;
+  background: #fef3c7; /* pastel gold underline */
+  margin: auto;
+  transition: width 0.3s ease-in-out;
+}
+
+.navbar a:hover {
+  color: #fef3c7;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* -------------------------------
+   Tables (Card Look)
+--------------------------------*/
+table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  animation: fadeIn 0.8s ease;
+}
+
+th, td {
+  padding: 14px 18px;
+  text-align: center;
+  font-size: 16px;
+}
+
+th {
+  background: linear-gradient(90deg, #0d9488, #6366f1);
+  color: white;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+  background-color: #f3f4f6;
+}
+
+tr:hover {
+  background-color: #c7d2fe; /* lavender hover */
+  transform: scale(1.01);
+  transition: all 0.2s ease-in-out;
+}
+
+/* Light faded rows */
+.light-text-row {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* -------------------------------
+   Links
+--------------------------------*/
+a {
+  color: #0d9488;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #6366f1;
+  text-shadow: 0px 0px 8px rgba(99,102,241,0.5);
+}
+
+/* -------------------------------
+   Cancelled Sessions
+--------------------------------*/
+s {
+  color: #dc2626;
+  font-style: italic;
+  text-decoration-thickness: 2px;
+}
+
+/* -------------------------------
+   Footer Info
+--------------------------------*/
+#lastUpdated, #txt {
+  font-size: 14px;
+  color: #4b5563;
+  text-align: right;
+  margin: 15px 25px;
+  font-style: italic;
+}
+
+/* -------------------------------
+   Animations
+--------------------------------*/
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* -------------------------------
+   Responsive (Mobile friendly)
+--------------------------------*/
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+
+  .navbar a {
+    display: block;
+    margin: 10px 0;
+  }
+}
